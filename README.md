@@ -1,16 +1,31 @@
-# React + Vite
+# RentEase — Rental Agreement System
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A web application built with React and Vite to streamline creating, managing, and generating rental agreements.
 
-Currently, two official plugins are available:
+## Features
+- **Agreement Generator:** Quickly fill in landlord, tenant, and property details.
+- **Responsive Interface:** Clean, user-friendly layout built with React.
+- **Fast Performance:** Powered by Vite for instant loading and development.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Tech Stack
+- **Frontend:** React, JavaScript, HTML5, CSS3
+- **Build Tool:** Vite
+- **Linting:** ESLint
 
-## React Compiler
+## Getting Started
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com
+   cd RentEase
+   ```
 
-## Expanding the ESLint configuration
+2. **Install dependencies**
+   ```bash
+   npm install
+   ```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+3. **Run the development server**
+   ```bash
+   npm run dev
+   ```
